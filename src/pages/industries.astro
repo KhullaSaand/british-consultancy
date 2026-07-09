@@ -1,0 +1,47 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const industries = [
+  { title: 'Technology & SaaS', desc: 'R&D tax credits, EMI schemes, and financial management for fast-growing tech companies.' },
+  { title: 'E-Commerce & Retail', desc: 'Multi-channel accounting, inventory valuation, and VAT compliance for retailers.' },
+  { title: 'Healthcare & Medical', desc: 'Specialist accounting for GP practices, dental clinics, and care homes.' },
+  { title: 'Construction & Property', desc: 'CIS returns, contract accounting, and project-based financial management.' },
+  { title: 'Professional Services', desc: 'Tailored solutions for law firms, consultancies, and agencies.' },
+  { title: 'Hospitality & Food', desc: 'Accounts for restaurants, hotels, pubs, and catering businesses.' },
+  { title: 'Non-Profit & Charities', desc: 'Fund accounting, SORP compliance, and grant management.' },
+  { title: 'Creative & Media', desc: 'Accounting for freelancers, agencies, and production houses.' },
+];
+---
+
+<Layout title="Industries" description="Specialist accounting services tailored to UK industries.">
+  <section class="py-20 bg-surface">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <span class="text-[14px] font-semibold text-secondary uppercase tracking-widest mb-4 block">Who we serve</span>
+      <h1 class="text-[48px] text-primary mb-4" style="font-family: 'Libre Caslon Text', serif;">Industries</h1>
+      <p class="text-[18px] text-on-surface-variant max-w-2xl leading-relaxed">We understand that every sector has unique financial challenges. Our team has deep experience across key UK industries.</p>
+    </div>
+  </section>
+
+  <section class="py-20 bg-surface">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {industries.map((ind) => (
+          <div class="group bg-white p-7 border border-outline-variant rounded hover:border-secondary transition-all duration-300">
+            <h3 class="text-[20px] text-primary mb-2" style="font-family: 'Libre Caslon Text', serif;">{ind.title}</h3>
+            <p class="text-[16px] text-on-surface-variant leading-relaxed">{ind.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-surface-container">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px] flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div>
+        <h2 class="text-[24px] text-primary mb-1" style="font-family: 'Libre Caslon Text', serif;">Don't see your industry?</h2>
+        <p class="text-[16px] text-on-surface-variant">We work with businesses across all sectors.</p>
+      </div>
+      <a href="/contact" class="shrink-0 bg-primary text-on-primary px-8 py-3 rounded text-[14px] font-semibold hover:opacity-90 transition-opacity">Get in Touch</a>
+    </div>
+  </section>
+</Layout>

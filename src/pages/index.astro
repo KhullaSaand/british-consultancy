@@ -1,0 +1,179 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Home">
+  <!-- Hero -->
+  <section class="relative h-[85vh] flex items-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <div class="w-full h-full bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80');"></div>
+      <div class="absolute inset-0" style="background: linear-gradient(90deg, rgba(251,248,250,0.95) 0%, rgba(251,248,250,0.8) 50%, rgba(251,248,250,0) 100%);"></div>
+    </div>
+    <div class="relative z-10 mx-auto px-6 lg:px-16 max-w-[1280px] w-full">
+      <div class="max-w-2xl">
+        <span class="text-[14px] font-semibold text-secondary uppercase tracking-widest mb-4 block">Chartered Accountants & Business Advisors</span>
+        <h1 class="text-[48px] lg:text-[56px] text-primary mb-6 leading-[1.15]" style="font-family: 'Libre Caslon Text', serif;">
+          Financial Clarity for <br/><span class="italic">Growing Businesses</span>
+        </h1>
+        <p class="text-[18px] text-on-surface-variant mb-10 max-w-lg leading-relaxed">
+          Expert UK tax advisory and bespoke accounting solutions designed for modern enterprise stability and growth.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="/contact" class="bg-primary text-on-primary px-8 py-3 rounded text-[14px] font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+            Partner With Us
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+          </a>
+          <a href="/services" class="border border-outline text-primary px-8 py-3 rounded text-[14px] font-semibold hover:bg-surface-container transition-colors">
+            View Our Services
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trusted By -->
+  <section class="py-12 bg-surface-container-low">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <p class="text-center text-[14px] font-semibold text-outline mb-8 uppercase tracking-widest">Trusted by leading British firms</p>
+      <div class="flex flex-wrap justify-between items-center opacity-50 grayscale hover:grayscale-0 transition-all duration-700 gap-8">
+        <span class="text-[18px] font-bold text-primary" style="font-family: 'Libre Caslon Text', serif;">Thompson & Co</span>
+        <span class="text-[18px] font-bold text-primary" style="font-family: 'Libre Caslon Text', serif;">Meridian Labs</span>
+        <span class="text-[18px] font-bold text-primary" style="font-family: 'Libre Caslon Text', serif;">Oakfield Group</span>
+        <span class="text-[18px] font-bold text-primary hidden sm:block" style="font-family: 'Libre Caslon Text', serif;">Harrison & Reid</span>
+        <span class="text-[18px] font-bold text-primary hidden md:block" style="font-family: 'Libre Caslon Text', serif;">Crestway Partners</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="py-20 bg-surface">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+        <div class="max-w-xl">
+          <h2 class="text-[32px] text-primary mb-4" style="font-family: 'Libre Caslon Text', serif;">Comprehensive Financial Architecture</h2>
+          <p class="text-[16px] text-on-surface-variant leading-relaxed">We don't just balance books; we build the financial framework that allows your business to scale with confidence and compliance.</p>
+        </div>
+        <a href="/services" class="text-[14px] font-semibold text-secondary flex items-center gap-1 group shrink-0">
+          Explore Full Service Menu
+          <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+        </a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <a href="/services/bookkeeping" class="group p-6 border border-outline-variant bg-white rounded hover:border-secondary transition-all duration-300 flex flex-col h-full">
+          <div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-primary mb-6 group-hover:bg-secondary group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+          </div>
+          <h3 class="text-[24px] text-primary mb-2" style="font-family: 'Libre Caslon Text', serif;">Bookkeeping</h3>
+          <p class="text-[16px] text-on-surface-variant mb-6 flex-grow leading-relaxed">Meticulous day-to-day record keeping with real-time digital reconciliation and VAT reporting.</p>
+          <div class="h-px w-8 bg-outline-variant group-hover:w-full transition-all duration-300 mb-3"></div>
+          <span class="text-[14px] font-semibold text-primary opacity-0 group-hover:opacity-100 transition-opacity">LEARN MORE</span>
+        </a>
+        <a href="/services/accounting" class="group p-6 border border-outline-variant bg-white rounded hover:border-secondary transition-all duration-300 flex flex-col h-full">
+          <div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-primary mb-6 group-hover:bg-secondary group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+          </div>
+          <h3 class="text-[24px] text-primary mb-2" style="font-family: 'Libre Caslon Text', serif;">Accounting</h3>
+          <p class="text-[16px] text-on-surface-variant mb-6 flex-grow leading-relaxed">Full statutory accounts production, corporation tax returns, and strategic audit preparation.</p>
+          <div class="h-px w-8 bg-outline-variant group-hover:w-full transition-all duration-300 mb-3"></div>
+          <span class="text-[14px] font-semibold text-primary opacity-0 group-hover:opacity-100 transition-opacity">LEARN MORE</span>
+        </a>
+        <a href="/services/financial-reporting" class="group p-6 border border-outline-variant bg-white rounded hover:border-secondary transition-all duration-300 flex flex-col h-full">
+          <div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-primary mb-6 group-hover:bg-secondary group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+          </div>
+          <h3 class="text-[24px] text-primary mb-2" style="font-family: 'Libre Caslon Text', serif;">Strategy Consulting</h3>
+          <p class="text-[16px] text-on-surface-variant mb-6 flex-grow leading-relaxed">Financial modelling, cash flow forecasting, and fractional CFO services for growth-stage ventures.</p>
+          <div class="h-px w-8 bg-outline-variant group-hover:w-full transition-all duration-300 mb-3"></div>
+          <span class="text-[14px] font-semibold text-primary opacity-0 group-hover:opacity-100 transition-opacity">LEARN MORE</span>
+        </a>
+        <a href="/services/back-office" class="group p-6 border border-outline-variant bg-white rounded hover:border-secondary transition-all duration-300 flex flex-col h-full">
+          <div class="w-12 h-12 rounded bg-surface-container flex items-center justify-center text-primary mb-6 group-hover:bg-secondary group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+          </div>
+          <h3 class="text-[24px] text-primary mb-2" style="font-family: 'Libre Caslon Text', serif;">Back Office</h3>
+          <p class="text-[16px] text-on-surface-variant mb-6 flex-grow leading-relaxed">End-to-end payroll, HR administration, and outsourced business process management.</p>
+          <div class="h-px w-8 bg-outline-variant group-hover:w-full transition-all duration-300 mb-3"></div>
+          <span class="text-[14px] font-semibold text-primary opacity-0 group-hover:opacity-100 transition-opacity">LEARN MORE</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us (Asymmetric Bento) -->
+  <section class="py-20 bg-surface-container">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+        <div class="md:col-span-4 flex flex-col justify-center">
+          <h2 class="text-[32px] text-primary mb-6" style="font-family: 'Libre Caslon Text', serif;">The British Consultancy Standard</h2>
+          <p class="text-[16px] text-on-surface-variant leading-relaxed">We combine old-world British professionalism with new-world technological efficiency.</p>
+        </div>
+        <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div class="bg-white p-8 rounded border border-outline-variant">
+            <svg class="w-8 h-8 text-secondary mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9" /></svg>
+            <h4 class="text-[24px] text-primary mb-2" style="font-family: 'Libre Caslon Text', serif;">UK-native expertise</h4>
+            <p class="text-[16px] text-on-surface-variant leading-relaxed">Deep knowledge of local HMRC regulations, R&D tax credits, and UK specific compliance mandates.</p>
+          </div>
+          <div class="bg-white p-8 rounded border border-outline-variant">
+            <svg class="w-8 h-8 text-secondary mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+            <h4 class="text-[24px] text-primary mb-2" style="font-family: 'Libre Caslon Text', serif;">Fixed monthly fees</h4>
+            <p class="text-[16px] text-on-surface-variant leading-relaxed">No hidden hourly billing. Transparent, predictable pricing tailored to your business scale.</p>
+          </div>
+          <div class="sm:col-span-2 bg-white p-8 rounded border border-outline-variant flex flex-col md:flex-row gap-8 items-center">
+            <div class="flex-grow">
+              <svg class="w-8 h-8 text-secondary mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" /></svg>
+              <h4 class="text-[24px] text-primary mb-2" style="font-family: 'Libre Caslon Text', serif;">Modern cloud stack</h4>
+              <p class="text-[16px] text-on-surface-variant leading-relaxed">Seamless integration with Xero, Sage, and QuickBooks, providing you with real-time financial dashboards.</p>
+            </div>
+            <div class="shrink-0 w-full md:w-64 h-40 bg-surface-container-high rounded flex items-center justify-center overflow-hidden">
+              <div class="text-center text-on-surface-variant/50">
+                <svg class="w-10 h-10 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+                <span class="text-[12px]">Financial Dashboard</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="py-20 bg-primary text-on-primary">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-16 text-center">
+        <div>
+          <div class="text-[48px] mb-2" style="font-family: 'Libre Caslon Text', serif;">500+</div>
+          <p class="text-[14px] font-semibold uppercase tracking-widest text-on-primary-container">UK Businesses Partnered</p>
+        </div>
+        <div>
+          <div class="text-[48px] mb-2" style="font-family: 'Libre Caslon Text', serif;">15+</div>
+          <p class="text-[14px] font-semibold uppercase tracking-widest text-on-primary-container">Years of Excellence</p>
+        </div>
+        <div>
+          <div class="text-[48px] mb-2" style="font-family: 'Libre Caslon Text', serif;">£2B+</div>
+          <p class="text-[14px] font-semibold uppercase tracking-widest text-on-primary-container">Assets Managed Yearly</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 bg-surface relative overflow-hidden">
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-secondary/5 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px] relative z-10 text-center">
+      <div class="max-w-3xl mx-auto border border-outline-variant bg-white p-16 rounded shadow-sm">
+        <h2 class="text-[32px] text-primary mb-6" style="font-family: 'Libre Caslon Text', serif;">Ready to take control of your finances?</h2>
+        <p class="text-[18px] text-on-surface-variant mb-10 leading-relaxed">Join the elite cohort of British firms that trust British Consultancy for clarity, compliance, and growth.</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="/contact" class="bg-primary text-on-primary px-8 py-3 rounded text-[14px] font-semibold hover:opacity-90 transition-opacity">
+            Schedule a Consultation
+          </a>
+          <a href="/services" class="bg-secondary text-white px-8 py-3 rounded text-[14px] font-semibold hover:opacity-90 transition-opacity">
+            View Our Services
+          </a>
+        </div>
+        <p class="mt-6 text-[14px] text-outline">No commitment required. Initial discovery call is free of charge.</p>
+      </div>
+    </div>
+  </section>
+</Layout>

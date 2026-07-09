@@ -1,0 +1,100 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About" description="Learn about British Consultancy — your trusted UK accounting partner.">
+  <section class="py-20 bg-surface">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <span class="text-[14px] font-semibold text-secondary uppercase tracking-widest mb-4 block">About us</span>
+      <h1 class="text-[48px] text-primary mb-4" style="font-family: 'Libre Caslon Text', serif;">British Consultancy</h1>
+      <p class="text-[18px] text-on-surface-variant max-w-lg">Your dedicated accounting partner, committed to financial excellence for UK businesses.</p>
+    </div>
+  </section>
+
+  <section class="py-20 bg-surface">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <div class="grid lg:grid-cols-12 gap-16">
+        <div class="lg:col-span-7">
+          <span class="text-[14px] font-semibold text-secondary uppercase tracking-widest mb-4 block">Our story</span>
+          <h2 class="text-[32px] text-primary mt-2 mb-6" style="font-family: 'Libre Caslon Text', serif;">Built on trust, driven by excellence</h2>
+          <div class="space-y-4 text-[16px] text-on-surface-variant leading-relaxed">
+            <p>British Consultancy was founded with a simple mission: to provide UK businesses with the kind of personalised, expert financial services that larger firms reserve for their biggest clients.</p>
+            <p>Based in the heart of London, our team of qualified accountants and financial advisors brings decades of combined experience across industries — from tech startups to established professional services firms.</p>
+            <p>We believe that great accounting isn't just about compliance. It's about giving you the financial clarity and strategic insight to make confident business decisions.</p>
+          </div>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="grid grid-cols-2 gap-6">
+            <div class="bg-white p-7 border border-outline-variant rounded text-center">
+              <div class="text-[36px] text-primary" style="font-family: 'Libre Caslon Text', serif;">500+</div>
+              <div class="text-[14px] text-on-surface-variant mt-1">UK Businesses Served</div>
+            </div>
+            <div class="bg-white p-7 border border-outline-variant rounded text-center">
+              <div class="text-[36px] text-primary" style="font-family: 'Libre Caslon Text', serif;">15+</div>
+              <div class="text-[14px] text-on-surface-variant mt-1">Years Experience</div>
+            </div>
+            <div class="bg-white p-7 border border-outline-variant rounded text-center">
+              <div class="text-[36px] text-primary" style="font-family: 'Libre Caslon Text', serif;">99.8%</div>
+              <div class="text-[14px] text-on-surface-variant mt-1">Accuracy Rate</div>
+            </div>
+            <div class="bg-white p-7 border border-outline-variant rounded text-center">
+              <div class="text-[36px] text-primary" style="font-family: 'Libre Caslon Text', serif;">24h</div>
+              <div class="text-[14px] text-on-surface-variant mt-1">Response Time</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 bg-surface-container">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <span class="text-[14px] font-semibold text-secondary uppercase tracking-widest mb-4 block">Our values</span>
+      <h2 class="text-[32px] text-primary mt-2 mb-12" style="font-family: 'Libre Caslon Text', serif;">What we stand for</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {[
+          { title: 'Accuracy', desc: 'Every number matters. We maintain meticulous standards to ensure error-free records.' },
+          { title: 'Integrity', desc: 'Transparent, honest, and ethical in everything we do. Your trust is our asset.' },
+          { title: 'Innovation', desc: 'Leveraging modern cloud tools and automation for faster, smarter services.' },
+          { title: 'Partnership', desc: "We don't just do your accounts — we become a trusted extension of your team." },
+        ].map((v) => (
+          <div class="bg-white p-7 border border-outline-variant rounded">
+            <h3 class="text-[20px] text-primary mb-2" style="font-family: 'Libre Caslon Text', serif;">{v.title}</h3>
+            <p class="text-[16px] text-on-surface-variant leading-relaxed">{v.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 bg-surface">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <span class="text-[14px] font-semibold text-secondary uppercase tracking-widest mb-4 block">Our team</span>
+      <h2 class="text-[32px] text-primary mt-2 mb-12" style="font-family: 'Libre Caslon Text', serif;">Meet the experts</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl">
+        {[
+          { initials: 'JW', name: 'James Wilson', role: 'Managing Director', bio: 'FCCA qualified with 18 years of experience in UK accounting and advisory.' },
+          { initials: 'SP', name: 'Sarah Palmer', role: 'Head of Advisory', bio: 'ACA qualified with a focus on business strategy and growth consulting.' },
+          { initials: 'DK', name: 'David Kumar', role: 'Senior Accountant', bio: 'CTA qualified specialist in UK corporation tax and VAT compliance.' },
+        ].map((p) => (
+          <div class="bg-white p-8 border border-outline-variant rounded text-center">
+            <div class="w-16 h-16 bg-surface-container rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span class="text-primary font-semibold text-lg" style="font-family: 'Libre Caslon Text', serif;">{p.initials}</span>
+            </div>
+            <h3 class="text-[18px] text-primary font-semibold">{p.name}</h3>
+            <p class="text-[14px] text-secondary mb-2">{p.role}</p>
+            <p class="text-[14px] text-on-surface-variant">{p.bio}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-primary text-on-primary text-center">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <h2 class="text-[32px] mb-4" style="font-family: 'Libre Caslon Text', serif;">Ready to work with us?</h2>
+      <p class="text-on-primary-container mb-8">Let's discuss how we can support your business goals.</p>
+      <a href="/contact" class="inline-block bg-secondary text-white px-8 py-3 rounded text-[14px] font-semibold hover:opacity-90 transition-opacity">Contact Us Today</a>
+    </div>
+  </section>
+</Layout>

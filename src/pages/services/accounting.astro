@@ -1,0 +1,69 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="Accounting Services" description="Full-spectrum UK accounting from management accounts to year-end and corporation tax.">
+  <section class="py-20 bg-surface">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <div class="flex items-center gap-3 mb-5">
+        <a href="/services" class="text-on-surface-variant text-[14px] hover:text-secondary transition-colors">Services</a>
+        <svg class="w-3 h-3 text-outline" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+        <span class="text-secondary text-[14px] font-semibold">Accounting</span>
+      </div>
+      <h1 class="text-[48px] text-primary mb-4" style="font-family: 'Libre Caslon Text', serif;">Accounting<br/>Services</h1>
+      <p class="text-[18px] text-on-surface-variant max-w-2xl leading-relaxed">Full statutory accounts production, corporation tax returns, and strategic audit preparation.</p>
+    </div>
+  </section>
+
+  <section class="py-20 bg-surface">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px]">
+      <div class="grid lg:grid-cols-12 gap-16">
+        <div class="lg:col-span-7">
+          <h2 class="text-[32px] text-primary mb-6" style="font-family: 'Libre Caslon Text', serif;">What's included</h2>
+          <div class="space-y-0">
+            {[
+              { title: 'Year-End Financial Statements', desc: 'Preparation of annual accounts in accordance with UK GAAP and Companies Act requirements.' },
+              { title: 'Corporation Tax Computation', desc: 'Tax computation, CT600 preparation, and online filing with HMRC.' },
+              { title: 'Management Accounts', desc: 'Monthly or quarterly management accounts with variance analysis and commentary.' },
+              { title: 'Payroll & RTI Submissions', desc: 'Full payroll processing with Real Time Information submissions to HMRC.' },
+              { title: 'Self-Assessment Tax Returns', desc: 'Personal tax return preparation for directors and business owners.' },
+              { title: 'Company Secretarial', desc: 'Annual returns, confirmation statements, and Companies House filings.' },
+            ].map((item) => (
+              <div class="flex gap-4 py-5 border-b border-outline-variant">
+                <svg class="w-5 h-5 text-secondary shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                <div>
+                  <h4 class="text-[16px] font-semibold text-primary mb-1">{item.title}</h4>
+                  <p class="text-[16px] text-on-surface-variant leading-relaxed">{item.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="bg-surface-container-low rounded border border-outline-variant p-8 lg:sticky lg:top-28">
+            <h3 class="text-[24px] text-primary mb-3" style="font-family: 'Libre Caslon Text', serif;">Is this service right for you?</h3>
+            <p class="text-[16px] text-on-surface-variant leading-relaxed mb-6">This service is designed for:</p>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-start gap-2.5 text-[16px] text-on-surface-variant"><span class="w-1.5 h-1.5 bg-secondary rounded-full mt-2 shrink-0"></span>Limited companies (Ltd)</li>
+              <li class="flex items-start gap-2.5 text-[16px] text-on-surface-variant"><span class="w-1.5 h-1.5 bg-secondary rounded-full mt-2 shrink-0"></span>Growing businesses with employees</li>
+              <li class="flex items-start gap-2.5 text-[16px] text-on-surface-variant"><span class="w-1.5 h-1.5 bg-secondary rounded-full mt-2 shrink-0"></span>Multi-entity groups</li>
+              <li class="flex items-start gap-2.5 text-[16px] text-on-surface-variant"><span class="w-1.5 h-1.5 bg-secondary rounded-full mt-2 shrink-0"></span>Businesses needing Corporation Tax support</li>
+            </ul>
+            <a href="/contact" class="block text-center bg-primary text-on-primary px-6 py-3 rounded text-[14px] font-semibold hover:opacity-90 transition-opacity">Get a Quote</a>
+            <p class="text-[14px] text-outline text-center mt-3">Free consultation. No obligation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-8 bg-surface-container">
+    <div class="mx-auto px-6 lg:px-16 max-w-[1280px] flex flex-col sm:flex-row items-center justify-between gap-6">
+      <h3 class="text-primary text-[20px]" style="font-family: 'Libre Caslon Text', serif;">Need deeper financial insights?</h3>
+      <a href="/services/financial-reporting" class="shrink-0 text-secondary hover:text-secondary/80 text-[14px] font-semibold flex items-center gap-2 transition-colors">
+        Financial Reporting
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+      </a>
+    </div>
+  </section>
+</Layout>
